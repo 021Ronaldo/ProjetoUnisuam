@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reservar</title>
+    <link rel="stylesheet" href="css/reserva.css">
+</head>
+<body>
+
+    <header class="header">
+        <h1 class="logo">RESTAURANTE SINFONIA<span>SABOR</span></h1>
+        <p>Reserve sua mesa com conforto e praticidade</p>
+    </header>
+
+    <main class="container">
+        <section class="card">
+            <h2>Reserva de Mesa</h2>
+
+            <form class="form">
+                <label for="nome">Nome completo</label>
+                <input type="text" id="nome" placeholder="Digite seu nome" required>
+
+                <label for="telefone">Telefone</label>
+                <input type="tel" id="telefone" placeholder="(XX) XXXXX-XXXX" required>
+
+                <label for="data">Data da reserva</label>
+                <input type="date" id="data" required>
+
+                <label for="hora">Horário</label>
+                <input type="time" id="hora" required>
+
+                <label for="pessoas">Quantidade de pessoas</label>
+                <select id="pessoas" required>
+                    <option value="">Selecione</option>
+                    <option>1 Pessoa</option>
+                    <option>2 Pessoas</option>
+                    <option>3 Pessoas</option>
+                    <option>4 Pessoas</option>
+                    <option>5 Pessoas</option>
+                    <option>6 Pessoas</option>
+                </select>
+
+                <button type="submit" class="btn">Reservar Mesa</button>
+            </form>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>© 2025 Restaurante Sinfonia Sabor — Todos os direitos reservados.</p>
+    </footer>
+
+</body>
+</html>

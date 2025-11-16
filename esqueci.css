@@ -1,0 +1,113 @@
+:root{
+  --bg: #fff8f2;
+  --card: #ffffff;
+  --accent: #c1442d;
+  --accent-dark: #9b301f;
+  --muted: #6b6b6b;
+  --radius: 14px;
+  --shadow: 0 6px 20px rgba(29,29,29,0.08);
+}
+
+*{box-sizing:border-box}
+html,body{height:100%}
+
+body{
+  margin:0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(180deg, var(--bg) 0%, #fff 100%);
+  display:flex;
+  align-items:center;      /* Centraliza vertical */
+  justify-content:center;  /* Centraliza horizontal */
+  padding:20px;
+}
+
+/* CARD CENTRALIZADO */
+.card{
+  width:100%;
+  max-width:420px;
+  background:var(--card);
+  padding:2rem;
+  border-radius:var(--radius);
+  box-shadow:var(--shadow);
+  text-align:center;
+}
+
+.card-header h1{
+  margin-top:0;
+  font-size:1.6rem;
+  color:#222;
+}
+
+.muted{
+  color:var(--muted);
+  font-size:0.9rem;
+}
+
+/* FORM */
+.form{
+  margin-top:1rem;
+  display:flex;
+  flex-direction:column;
+  gap:0.5rem;
+  width:100%;
+}
+
+label{
+  text-align:left;             /* Label à esquerda */
+  font-weight:600;
+  margin-bottom:2px;
+}
+
+input[type="email"]{
+  width:100%;
+  padding:0.85rem 1rem;
+  border-radius:10px;
+  border:1px solid #ddd;
+  font-size:1rem;
+  outline:none;
+}
+
+input[type="email"]:focus{
+  border-color:var(--accent);
+  box-shadow:0 4px 12px rgba(193,68,45,0.12);
+}
+
+.btn{
+  background:var(--accent);
+  padding:0.9rem;
+  color:white;
+  font-weight:bold;
+  border:none;
+  border-radius:10px;
+  cursor:pointer;
+  margin-top:0.5rem;
+}
+
+.row{
+  margin-top:1rem;
+  display:flex;
+  justify-content:space-between;
+}
+
+.link{
+  font-size:0.9rem;
+  color:var(--accent-dark);
+  text-decoration:none;
+}
+
+.feedback{
+  margin-top:1rem;
+  padding:0.9rem;
+  border-radius:10px;
+  font-weight:600;
+}
+
+.feedback.success{
+  background:#eaf7f0;
+  color:#11633a;
+}
+
+.feedback.error{
+  background:#ffe7e7;
+  color:#7a2b2b;
+}
